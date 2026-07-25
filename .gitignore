@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
+# Raw data files (keep placeholder)
+data/raw/*
+!data/raw/.gitkeep
+
+# Temporary notebook execution files
+*.nbconvert.ipynb
+.jupyter_execute/
